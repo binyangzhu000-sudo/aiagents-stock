@@ -2430,7 +2430,7 @@ def display_config_manager():
 
         st.markdown("---")
         st.markdown("### Atlas Cloud API配置（可选）")
-        st.markdown("[Atlas Cloud](https://www.atlascloud.ai) 提供 OpenAI 兼容接口。设置 `ATLASCLOUD_API_KEY` 后（未设置 OrcaRouter / NVIDIA 时）优先使用 Atlas Cloud 引擎。")
+        st.markdown("[Atlas Cloud](https://www.atlascloud.ai?utm_source=github&utm_medium=link&utm_campaign=aiagents-stock) 提供 OpenAI 兼容接口。设置 `ATLASCLOUD_API_KEY` 后（未设置 OrcaRouter / NVIDIA 时）优先使用 Atlas Cloud 引擎。")
 
         atlas_api_key_info = config_info["ATLASCLOUD_API_KEY"]
         current_atlas_api_key = st.session_state.temp_config.get("ATLASCLOUD_API_KEY", "")
@@ -2438,7 +2438,7 @@ def display_config_manager():
             f"🔑 {atlas_api_key_info['description']}",
             value=current_atlas_api_key,
             type="password",
-            help="从 https://console.atlascloud.ai/api-keys 获取 API Key",
+            help="从 https://console.atlascloud.ai/api-keys?utm_source=github&utm_medium=link&utm_campaign=aiagents-stock 获取 API Key",
             key="input_atlascloud_api_key"
         )
         st.session_state.temp_config["ATLASCLOUD_API_KEY"] = new_atlas_api_key

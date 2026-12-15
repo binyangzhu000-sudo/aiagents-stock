@@ -156,7 +156,7 @@ ORCAROUTER_BASE_URL=https://api.orcarouter.ai/v1
 ORCAROUTER_MODEL=orcarouter/auto
 
 # ===== 可选：Atlas Cloud（OpenAI 兼容，未设置 OrcaRouter / NVIDIA 时优先于 DeepSeek）=====
-# https://console.atlascloud.ai/api-keys | 模型示例：deepseek-ai/deepseek-v4-flash
+# https://console.atlascloud.ai/api-keys?utm_source=github&utm_medium=link&utm_campaign=aiagents-stock | 模型示例：deepseek-ai/deepseek-v4-flash
 ATLASCLOUD_API_KEY=
 ATLASCLOUD_BASE_URL=https://api.atlascloud.ai/v1
 ```
